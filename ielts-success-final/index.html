@@ -1,0 +1,81 @@
+<!--
+  IELTS Success - simple multi-page site (editable)
+  Footer shows: Made by Musurmonov Muhammadamin
+  To change price, languages, or banner text edit /assets/js/script.js variables at top.
+-->
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IELTS Success</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- logo file: assets/img/logo.png -->
+      <div class="logo">
+        <img src="assets/img/logo.png" alt="IELTS Success logo">
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="free.html" class="nav-link">Free</a>
+        <a href="premium.html" class="nav-link">Premium</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 id="heroTitle">IELTS Success</h1>
+        <p id="heroSubtitle">Imtihonga tayyorlanish uchun eng to'liq materiallar — hoziroq boshlang.</p>
+        <div class="controls">
+          <button id="getStarted" class="btn primary">Boshlash</button>
+          <select id="langSelect" aria-label="Til tanlash">
+            <option value="uz">O'zbekcha</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="container promo">
+      <div class="promo-left">
+        <h2 id="promoTitle">Premium afzalliklari</h2>
+        <ul id="promoList">
+          <!-- promo items filled by script.js for easy editing -->
+        </ul>
+        <p class="price-line">Premium narxi: <strong id="priceText">25 000 so'm</strong></p>
+        <a id="goPremium" class="btn accent">Premiumga o'tish</a>
+      </div>
+      <div class="promo-right">
+        <div class="promo-card">
+          <h3 id="whyTitle">Nega Premium?</h3>
+          <p id="whyText">Premium bo'limda chuqur materiallar, real testlar va video darslar mavjud.</p>
+          <img src="assets/img/promo-illustration.png" alt="promo illustration">
+        </div>
+      </div>
+    </section>
+
+    <section class="container features">
+      <h2 id="featuresTitle">Nimalarni o'rganasiz</h2>
+      <div class="grid">
+        <div class="card"><h4>Writing</h4><p>Band 8–9 namunalar va tahlillar.</p></div>
+        <div class="card"><h4>Speaking</h4><p>Top savollar, model javoblar.</p></div>
+        <div class="card"><h4>Listening</h4><p>Real audio+transkript.</p></div>
+        <div class="card"><h4>Reading</h4><p>Qiyin matnlar va strategiyalar.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 IELTS Success — Made by Musurmonov Muhammadamin</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
